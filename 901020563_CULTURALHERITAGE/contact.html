@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact & Feedback</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header> <nav class="navbar">
+        <div class="logo">Basotho Heritage</div>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="clothing.html">Clothing</a></li>
+        <li><a href="music.html">Music & Dance</a></li>
+        <li><a href="crafts.html">Crafts & Art</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav></header>
+
+  <section class="contact-section">
+    <h2>Contact & Feedback</h2>
+    <form class="contact-form" action="#" method="post">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <label>Topic:</label>
+      <select name="topic" required>
+        <option value="">Select</option>
+        <option value="clothing">Clothing</option>
+        <option value="music">Music & Dance</option>
+        <option value="crafts">Crafts & Art</option>
+      </select>
+      <label>Message:</label>
+      <textarea name="message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+</body>
+</html>

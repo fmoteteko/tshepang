@@ -1,0 +1,127 @@
+
+.body{
+  background-image: url(""C:\Users\cash\OneDrive\Desktop\901020563_CULTURALHERITAGE\IMAGES\flag.jpg"");
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  color: white;
+  text-align: center;
+}
+/* Navigation Bar */
+.navbar {
+  background-color:blue;
+  padding: 10px 20px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background-color: #333;
+    width: 100%;
+    top: 50px;
+    left: 0;
+  }
+
+  .menu-toggle:checked + .hamburger + .nav-links {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Hero Section */
+.hero {
+  padding: 50px 20px;
+  background: #eeeaf5;
+  text-align: center;
+}
+
+/* Overview Section */
+.overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.overview .box {
+  background-color: #ffffff;
+  border: 2px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.overview .box a {
+  color: #333;
+  text-decoration: none;
+}
+
+.overview .box:hover {
+  background-color: #f0f0f0;
+}
+.carousel {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.slider {
+  width: 100%;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  width: 300%;
+  animation: slide 12s infinite;
+}
+
+.slides img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+@keyframes slide {
+  0%   { margin-left: 0%; }
+  33%  { margin-left: -100%; }
+  66%  { margin-left: -200%; }
+  100% { margin-left: 0%; }
+}
